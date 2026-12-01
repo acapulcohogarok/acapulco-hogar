@@ -110,7 +110,7 @@ window.AH_DATA = {
     {"id":"sillas-gervasoni-con-almohadon","cat":"sillas","name":"Gervasoni con almohadon","img":"sillas-gervasoni-con-almohadon-mvfm2hk6.jpg","sec":"exterior","price":82700,"desc":"DESCUENTO POR CANTIDAD A PARTIR DE 18 U. \n> CONSULTAR.","dims":"62 cm de ancho × 50 cm de profundidad"},
     {"id":"sillas-silla-bali","cat":"sillas","name":"Silla Bali","img":"sillas-silla-bali-mvr261tv.jpg","sec":"comedor","price":69000,"desc":"> CONSULTAR EL DESCUENTO POR CANTIDAD, A PARTIR DE 18 U. <","dims":"58 ancho x 65 prof x 80 altura total"},
     {"id":"sillones-exterior-sillon-lunatico-con-almohadon","cat":"sillones-exterior","name":"Sillon Lunatico + almohadon","img":"sillones-exterior-sillon-lunatico-con-al-mwjix4iq.jpg","sec":"sillones","price":114380,"desc":"PRECIO FINAL UNITARIO. \nHACEMOS DESCUENTO POR CANTIDAD A PARTIR DE +18 U. > CONSULTAR PORCENTAJE.","dims":"Incluye almohadón (color a elección)"},
-    {"id":"sillas-silla-industrial","cat":"sillas","name":"Silla Industrial","img":"sillas-silla-industrial-mx551t5u.jpg","sec":"comedor","price":26500,"dims":"48 cm de ancho x 80 cm de altura total","featured":true},
+    {"id":"sillas-silla-industrial","cat":"sillas","name":"Silla Industrial","img":"sillas-silla-industrial-mx551t5u.jpg","sec":"comedor","price":26699,"featured":true},
     {"id":"sillas-silla-vintage","cat":"sillas","name":"Silla Vintage","img":"sillas-silla-vintage-mx55ai6i.jpg","sec":"comedor","price":54100,"dims":"48 cm ancho x 80 cm altura total"}
   ]
 };
