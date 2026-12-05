@@ -92,7 +92,7 @@ window.AH_DATA = {
     {"id":"mesas-mesa-espejo","cat":"mesas","name":"Mesa Espejo DUO (SIN CRISTALES)","img":"mesas-11.jpg","price":72000,"duo":54000,"sec":"ratonas","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U.\n> CONSULTAR.","priceText":"LAS DOS MESITAS"},
     {"id":"mesas-vidrio-56-cm-diametro","cat":"mesas","name":"Vidrio de 56 cm de diámetro","img":"mesas-12.jpg","price":22000,"sinIva":true,"sec":"vidrios"},
     {"id":"mesas-vidrio-60-40-cm-rectangular","cat":"mesas","name":"Vidrio rectangular 60 × 40 cm","img":"mesas-13.jpg","price":24000,"sinIva":true,"sec":"vidrios"},
-    {"id":"deco-lampara-nueva-roma","cat":"deco","name":"Lámpara Nueva Roma","img":"deco-02.jpg","price":59985,"dims":"48 × 24 cm","sec":"lamparas"},
+    {"id":"deco-lampara-nueva-roma","cat":"deco","name":"Lámpara Nueva Roma","img":"deco-02.jpg","price":41000,"dims":"48 × 24 cm","sec":"lamparas"},
     {"id":"deco-lampara-diamante","cat":"deco","name":"Lámpara Diamante","img":"deco-03.jpg","price":41000,"dims":"48 × 27 cm","sec":"lamparas"},
     {"id":"deco-lampara-diamante-xl","cat":"deco","name":"Lámpara Diamante XL","img":"deco-04.jpg","price":65985,"dims":"48 × 43 cm","sec":"lamparas"},
     {"id":"deco-lampara-modena","cat":"deco","name":"Lámpara Modena","img":"deco-lampara-modena-mullf6hg.jpg","price":48000,"dims":"50 × 50 cm","materials":["Yute fibra natural","Tejido en marrón o negro","Hierro macizo pintado al horno (negro o blanco)"],"featured":true,"sec":"lamparas"},
