@@ -86,7 +86,7 @@ window.AH_DATA = {
     {"id":"mesas-mesa-x","cat":"mesas","name":"Mesa \"X\"","img":"mesas-mesa-x-mvif50it.jpg","priceText":"A medida · consultar","sec":"a-medida","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U. \n> CONSULTAR! MEDIDA RECOMENDADA 1,40 x 0.80 / 1,80 x 0,80 cm"},
     {"id":"mesas-mesa-redonda","cat":"mesas","name":"Mesa Redonda (SIN VIDRIO)","img":"mesas-06.jpg","price":25000,"sec":"ratonas","dims":"56 DIAMETRO"},
     {"id":"mesas-mesa-tambor","cat":"mesas","name":"Mesa Tambor (SIN VIDRIO)","img":"mesas-07.jpg","price":31000,"sec":"ratonas","dims":"56 DIAMETRO"},
-    {"id":"mesas-mesa-rectangular","cat":"mesas","name":"Mesa Rectangular (SIN VIDRIO)","img":"mesas-08.jpg","price":35000,"sinIva":true,"dims":"60 × 40","notes":["No incluye vidrio (se apoya suelto)"],"sec":"ratonas","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U.\n> CONSULTAR."},
+    {"id":"mesas-mesa-rectangular","cat":"mesas","name":"Mesa Rectangular (SIN VIDRIO)","img":"mesas-08.jpg","price":35000,"sinIva":true,"dims":"60 × 40","notes":["No incluye vidrio (se apoya suelto)"],"sec":"ratonas"},
     {"id":"mesas-mesa-redonda-xl","cat":"mesas","name":"Mesa Redonda \"XL\" (SIN VIDRIO)","img":"mesas-09.jpg","price":31000,"sinIva":true,"sec":"ratonas"},
     {"id":"mesas-mesa-roma","cat":"mesas","name":"Mesa Roma (SIN VIDRIO)","img":"mesas-10.jpg","price":35000,"notes":["No incluye vidrio (se apoya suelto)"],"sec":"ratonas","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U.\n> CONSULTAR.","dims":"40 x 60 cm."},
     {"id":"mesas-mesa-espejo","cat":"mesas","name":"Mesa Espejo DUO (SIN CRISTALES)","img":"mesas-11.jpg","price":72000,"duo":54000,"sec":"ratonas","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U.\n> CONSULTAR.","priceText":"LAS DOS MESITAS"},
