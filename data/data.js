@@ -84,7 +84,7 @@ window.AH_DATA = {
     {"id":"mesas-mesa-kala","cat":"mesas","name":"Mesa Kala","img":"mesas-mesa-kala-mvidzjfw.jpg","priceText":"A medida · consultar","sec":"a-medida","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U.\n> CONSULTAR! MEDIDA RECOMENDADA 1,40 x 0,80 / 1,80 x 0,80 cm"},
     {"id":"mesas-mesa-tulum","cat":"mesas","name":"Mesa Tulum","img":"mesas-mesa-tulum-mvif1t5v.jpg","priceText":"A medida · consultar","sec":"a-medida","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U. \n> CONSULTAR ! MEDIDA RECOMENDADA 0.90 cm Diametro."},
     {"id":"mesas-mesa-x","cat":"mesas","name":"Mesa \"X\"","img":"mesas-mesa-x-mvif50it.jpg","priceText":"A medida · consultar","sec":"a-medida","desc":"DESCUENTO POR CANTIDAD A PARTIR DE 6 U. \n> CONSULTAR! MEDIDA RECOMENDADA 1,40 x 0.80 / 1,80 x 0,80 cm"},
-    {"id":"mesas-mesa-redonda","cat":"mesas","name":"Mesa Redonda (SIN VIDRIO)","img":"mesas-06.jpg","price":25000,"sec":"ratonas","dims":"56 DIAMETRO"},
+    {"id":"mesas-mesa-redonda","cat":"mesas","name":"Mesa Redonda (SIN VIDRIO)","img":"mesas-06.jpg","price":25000,"sec":"ratonas","dims":"56 DIAMETRO","desc":"los vidrios se apoyan sobre la mesa, no van pegados"},
     {"id":"mesas-mesa-tambor","cat":"mesas","name":"Mesa Tambor (SIN VIDRIO)","img":"mesas-07.jpg","price":31000,"sec":"ratonas","dims":"56 DIAMETRO"},
     {"id":"mesas-mesa-rectangular","cat":"mesas","name":"Mesa Rectangular (SIN VIDRIO)","img":"mesas-08.jpg","price":35000,"sinIva":true,"dims":"60 × 40","notes":["No incluye vidrio (se apoya suelto)"],"sec":"ratonas"},
     {"id":"mesas-mesa-redonda-xl","cat":"mesas","name":"Mesa Redonda \"XL\" (SIN VIDRIO)","img":"mesas-09.jpg","price":31000,"sinIva":true,"sec":"ratonas"},
