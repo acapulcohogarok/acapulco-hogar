@@ -87,7 +87,7 @@ window.AH_DATA = {
     {"id":"mesas-mesa-redonda","cat":"mesas","name":"Mesa Redonda (SIN VIDRIO)","img":"mesas-06.jpg","price":25000,"sec":"ratonas","dims":"56 DIAMETRO","desc":"los vidrios se apoyan sobre la mesa, no van pegados"},
     {"id":"mesas-mesa-tambor","cat":"mesas","name":"Mesa Tambor (SIN VIDRIO)","img":"mesas-07.jpg","price":31000,"sec":"ratonas","dims":"56 DIAMETRO","desc":"los vidrios se apoyan sobre la mesa, no van pegados ni encastrados."},
     {"id":"mesas-mesa-rectangular","cat":"mesas","name":"Mesa Rectangular (SIN VIDRIO)","img":"mesas-08.jpg","price":35000,"sinIva":true,"dims":"60 × 40","notes":["No incluye vidrio (se apoya suelto)"],"sec":"ratonas"},
-    {"id":"mesas-mesa-redonda-xl","cat":"mesas","name":"Mesa Redonda \"XL\" (SIN VIDRIO)","img":"mesas-09.jpg","price":31000,"sinIva":true,"sec":"ratonas"},
+    {"id":"mesas-mesa-redonda-xl","cat":"mesas","name":"Mesa Redonda \"XL\" (SIN VIDRIO)","img":"mesas-09.jpg","price":31000,"sinIva":true,"sec":"ratonas","desc":"los vidrios se apoyan sobre la mesa, no van pegados ni encastrados."},
     {"id":"mesas-mesa-roma","cat":"mesas","name":"Mesa Roma (SIN VIDRIO)","img":"mesas-10.jpg","price":35000,"notes":["No incluye vidrio (se apoya suelto)"],"sec":"ratonas","dims":"40 x 60 cm."},
     {"id":"mesas-mesa-espejo","cat":"mesas","name":"Mesa Espejo DUO (SIN CRISTALES)","img":"mesas-11.jpg","price":72000,"duo":54000,"sec":"ratonas","priceText":"LAS DOS MESITAS"},
     {"id":"mesas-vidrio-56-cm-diametro","cat":"mesas","name":"Vidrio de 56 cm de diámetro","img":"mesas-12.jpg","price":22000,"sinIva":true,"sec":"vidrios"},
